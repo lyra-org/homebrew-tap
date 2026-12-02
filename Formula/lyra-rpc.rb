@@ -1,6 +1,8 @@
 class LyraRpc < Formula
   desc "Discord rich presence for the Lyra music server"
   homepage "https://github.com/lyra-org/lyra-rpc"
+  url "https://github.com/lyra-org/lyra-rpc/archive/refs/tags/v0.0.1.tar.gz"
+  sha256 "2d97ba484232b83811ff5e6e7e59748b4bf00ba15bfe12b26cc605940ff0dd53"
   license :cannot_represent
   head "https://github.com/lyra-org/lyra-rpc.git", branch: "main"
 
@@ -18,6 +20,6 @@ class LyraRpc < Formula
   end
 
   test do
-    assert_match "lyra-rpc", shell_output("#{bin}/lyra-rpc --version")
+    assert_match version.to_s, shell_output("#{bin}/lyra-rpc --version")
   end
 end
