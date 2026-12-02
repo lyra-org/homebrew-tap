@@ -6,6 +6,12 @@ class LyraRpc < Formula
   license :cannot_represent
   head "https://github.com/lyra-org/lyra-rpc.git", branch: "main"
 
+  bottle do
+    root_url "https://github.com/lyra-org/homebrew-tap/releases/download/lyra-rpc-0.0.1"
+    sha256 cellar: :any_skip_relocation, arm64_tahoe:  "26a172c694422e017c36e1fa139d1291e270881815f6bfe4d1c976aed50bd9d7"
+    sha256 cellar: :any_skip_relocation, x86_64_linux: "681c103c1d818d88824ecc80c217bde33574187d2aa9810f3d3a968ce9da0f79"
+  end
+
   depends_on "zig" => :build
 
   def install
